@@ -1,0 +1,25 @@
+{
+  "name": "wf-studio-pro",
+  "version": "4.0.0",
+  "description": "WF Studio Pro - Watch Face Designer & .wf Builder",
+  "main": "main.js",
+  "author": "WF Studio",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.wfstudio.pro",
+    "productName": "WF Studio Pro",
+    "files": ["main.js", "app/**/*"],
+    "win": {
+      "target": "portable",
+      "artifactName": "WF-Studio-Pro.exe"
+    }
+  }
+}
